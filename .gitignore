@@ -1,0 +1,27 @@
+# =========================
+# Build outputs
+# =========================
+/Debug/
+/Release/
+/build/
+/*.elf
+/*.hex
+/*.bin
+/*.map
+/*.o
+/*.d
+/*.su
+
+# =========================
+# STM32CubeIDE / Eclipse
+# =========================
+.settings/
+*.launch
+*.pydevproject
+
+# Workspace files
+*.swp
+*.swo
+*~
+
+
